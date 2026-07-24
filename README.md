@@ -13,6 +13,15 @@ A modern, cross-platform task management, study planning, and note-taking applic
 
 ---
 
+## 📸 App Screenshots
+
+<p align="center">
+  <img src="screen1.png" width="45%" alt="Calendar & Analytics"/>
+  <img src="screen2.png" width="45%" alt="Notes & Filtering"/>
+</p>
+
+---
+
 ## ✨ Key Features
 
 * 📅 **Interactive Calendar View:** Effortlessly view, schedule, and track tasks mapped to specific dates with intuitive calendar navigation.
