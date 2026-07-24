@@ -16,8 +16,8 @@ A modern, cross-platform task management, study planning, and note-taking applic
 ## 📸 App Screenshots
 
 <p align="center">
-  <img src="screen1.png" width="45%" alt="Calendar & Analytics"/>
-  <img src="screen2.png" width="45%" alt="Notes & Filtering"/>
+  <img src="./screen1.png" width="45%" alt="Calendar & Analytics"/>
+  <img src="./screen2.png" width="45%" alt="Notes & Filtering"/>
 </p>
 
 ---
