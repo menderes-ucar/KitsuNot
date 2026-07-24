@@ -1,4 +1,4 @@
-# 📝 Task Management & Daily Planner App
+# 📝 Advanced Task Management & Daily Productivity Planner
 
 <p align="left">
   <img src="https://img.shields.io/badge/Flutter-3.35-02569B?logo=flutter&logoColor=white"/>
@@ -9,50 +9,69 @@
   <img src="https://img.shields.io/badge/Maintained-Yes-brightgreen"/>
 </p>
 
-A modern, cross-platform task management, study planning, and note-taking application built with **Flutter** and **Firebase**. It helps users manage daily activities, track task completion rates through dynamic analytics, view scheduled plans via an interactive calendar, and capture quick notes.
+## 📖 Comprehensive Overview
+
+The **Task Management & Daily Planner** is a sophisticated, full-stack cross-platform application engineered to streamline daily workflows, boost personal productivity, and provide granular insights into task completion habits. Built entirely with a robust **Flutter** frontend and powered by **Firebase's** real-time cloud infrastructure, this application goes beyond conventional to-do lists by integrating dynamic academic/work scheduling, performance analytics, and contextual note-taking into a single, cohesive user experience.
+
+Designed with a strict focus on clean architecture, the app provides a highly responsive **Material 3** user interface that adapts flawlessly to multiple environments. Users can categorize their tasks into specific modules (such as Work, Personal, or Shopping), set precise priority and urgency levels, and track their weekly progression through interactive, real-time data visualizations. 
+
+Whether you are managing complex project deadlines, organizing daily study routines, or maintaining detailed personal logs, this application offers a resilient, cloud-synced, and multi-lingual ecosystem tailored for modern productivity demands. The architecture ensures low-latency database queries and a seamless offline-to-online synchronization process.
 
 ---
 
-## 📸 App Screenshots
+## 📸 Production UI Showcase
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e0f67be3-2db8-41bd-bb4e-9fbba6c701f4" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%;" alt="Task Management & Advanced Filtering"/>
-  <img src="https://github.com/user-attachments/assets/6e2e1a57-4ccb-47fb-8b63-6d1527997bab" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%;" alt="Academic Performance Analytics"/>
+  <img src="https://github.com/user-attachments/assets/e0f67be3-2db8-41bd-bb4e-9fbba6c701f4" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Task Management & Advanced Filtering"/>
+  <img src="https://github.com/user-attachments/assets/6e2e1a57-4ccb-47fb-8b63-6d1527997bab" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Academic Performance Analytics"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5271f936-ffe7-49fe-a35f-c82551ba9e4c" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%;" alt="Intelligent Calendar Grid"/>
-  <img src="https://github.com/user-attachments/assets/6c303a0d-7b85-4387-9b0b-1ba0cb3bce1c" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%;" alt="Productivity Engine & Smart Notes"/>
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ebcafb46-c06d-4528-a418-51161a99dd2d" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%;" alt="Localization & Premium Feature Flags"/>
+  <img src="https://github.com/user-attachments/assets/5271f936-ffe7-49fe-a35f-c82551ba9e4c" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Intelligent Calendar Grid"/>
+  <img src="https://github.com/user-attachments/assets/6c303a0d-7b85-4387-9b0b-1ba0cb3bce1c" width="48%" style="max-width: 450px; border-radius: 12px; margin: 1%; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Productivity Engine & Smart Notes"/>
 </p>
 
 ---
 
-## ✨ Key Features
+## ✨ Core Features & Modules
 
-* 📅 **Interactive Calendar View:** Effortlessly view, schedule, and track tasks mapped to specific dates with intuitive calendar navigation.
-* 📊 **Performance Analytics & Statistics:** Track overall productivity with visual charts, completion rates, pending tasks, and 7-day activity logs.
-* 🏷️ **Smart Task Filtering & Priorities:** Categorize tasks (Personal, Work, Shopping) and set urgency levels (Normal, Urgent) for better daily focus.
-* 📝 **Dedicated Note-Taking Module:** Quickly create, store, and organize notes alongside daily schedule tasks.
-* 🌐 **Multi-Language Support:** Multi-lingual interface options including English, Turkish, Spanish, French, German, and Italian.
-* ☁️ **Real-Time Data Sync:** Cloud-backed storage powered by Firebase / Firestore for instant data sync.
+### 📅 Intelligent Calendar & Scheduling
+* **Dynamic Grid Mapping:** Effortlessly view, schedule, and track tasks mapped to specific dates utilizing a highly interactive calendar infrastructure.
+* **Timeline Management:** Plan your weeks and months ahead with visual cues indicating busy days and high-priority deadlines.
+
+### 📊 Performance Analytics Engine
+* **Visual Productivity Charts:** Track overall productivity with beautifully rendered data visualizations.
+* **Metric Tracking:** Monitor precise task completion rates, evaluate pending assignments, and analyze your 7-day continuous activity logs to build better habits.
+
+### 🏷️ Advanced Task Filtering & Priority Control
+* **Contextual Categorization:** Separate your life seamlessly by assigning tasks to custom categories (e.g., Personal, Work, Shopping, Academic).
+* **Urgency Flags:** Set urgency levels (Normal, Urgent, Critical) to ensure high-priority items always stay at the top of your focus list.
+
+### 📝 Dedicated Note-Taking Architecture
+* **Rich-Text Logging:** Quickly create, store, and organize comprehensive notes alongside your daily schedule without switching between multiple apps.
+* **Quick Capture:** Designed for rapid data entry, ensuring you never lose a sudden idea or an important meeting detail.
+
+### 🌐 Global Reach & Cloud Synchronization
+* **Multi-Language Localization:** Fully localized user interface supporting English, Turkish, Spanish, French, German, and Italian out of the box.
+* **Real-Time Firebase Sync:** Built on Cloud Firestore to guarantee instant data synchronization across all your devices, ensuring your planner is always up-to-date.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 🛠️ Technical Stack & Architecture
 
-* **Frontend:** Flutter & Dart
-* **Backend / Database:** Firebase Authentication & Cloud Firestore
-* **State Management & UI:** Material 3 Components, Custom Widgets, & Dynamic Charts
-* **Architecture:** Clean & Scalable Feature-based Architecture
+| Component | Technology | Description |
+| :--- | :--- | :--- |
+| **Frontend Framework** | Flutter (v3.35) | Delivers a high-performance, natively compiled UI. |
+| **Language** | Dart (v3.9) | Ensures type safety and fast ahead-of-time (AOT) compilation. |
+| **Backend & Database** | Firebase / Cloud Firestore | Provides NoSQL cloud data storage with real-time listeners. |
+| **UI/UX Design** | Material 3 | Implements modern design guidelines, dynamic themes, and smooth animations. |
 
 ---
 
 ## 🚀 Getting Started
 
+Follow these steps to run the project locally on your machine:
+
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/menderes-ucar/KitsuNotE.git](https://github.com/menderes-ucar/KitsuNot.git)
+   git clone [https://github.com/menderes-ucar/YOUR_REPO_NAME.git](https://github.com/menderes-ucar/YOUR_REPO_NAME.git)
