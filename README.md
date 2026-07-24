@@ -55,4 +55,4 @@ A modern, cross-platform task management, study planning, and note-taking applic
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/menderes-ucar/YOUR_REPO_NAME.git](https://github.com/menderes-ucar/YOUR_REPO_NAME.git)
+   git clone [https://github.com/menderes-ucar/KitsuNotE.git](https://github.com/menderes-ucar/KitsuNot.git)
