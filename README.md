@@ -13,16 +13,6 @@ A modern, cross-platform task management, study planning, and note-taking applic
 
 ---
 
-## 📸 App Screenshots
-
-<p align="center">
-  <img src="image_cb354c.png" width="100%" alt="App Screens Overview"/>
-  <br/><br/>
-  <img src="image_cb37f4.png" width="80%" alt="Note Taking Screen"/>
-</p>
-
----
-
 ## ✨ Key Features
 
 * 📅 **Interactive Calendar View:** Effortlessly view, schedule, and track tasks mapped to specific dates with intuitive calendar navigation.
@@ -44,8 +34,6 @@ A modern, cross-platform task management, study planning, and note-taking applic
 ---
 
 ## 🚀 Getting Started
-
-To run this project locally, follow these steps:
 
 1. **Clone the repository:**
    ```bash
