@@ -16,8 +16,15 @@ A modern, cross-platform task management, study planning, and note-taking applic
 ## 📸 App Screenshots
 
 <p align="center">
-  <img src="./screen1.png" width="45%" alt="Calendar & Analytics"/>
-  <img src="./screen2.png" width="45%" alt="Notes & Filtering"/>
+ <img src="https://img.shields.io/badge/Dart-3.9-0175C2?logo=dart&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Cloud%20Firestore-Database-orange"/>
+
+<img src="https://img.shields.io/badge/Material%203-UI-6200EE"/>
+
+<img src="https://img.shields.io/badge/Maintained-Yes-brightgreen"/>
 </p>
 
 ---
